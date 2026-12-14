@@ -106,6 +106,11 @@ body.menu-open{overflow:hidden}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:4px}
 @media(max-width:720px){.hero-bg{object-position:50% 8%}}
 
+/* video: on white, under the band logo rows */
+.video{padding-block:clamp(16px,3vw,40px) clamp(24px,4vw,48px)}
+.video .frame{aspect-ratio:16/9}
+.video iframe{width:100%;height:100%;border:0;display:block}
+
 /* logo rows: top row scrolls right, bottom row left */
 .logos{padding-block:clamp(20px,3vw,36px)}
 .marquee{overflow:hidden;padding-block:clamp(14px,1.8vw,22px)}
@@ -204,6 +209,7 @@ footer small b{font-family:var(--head);font-weight:900;color:var(--text);letter-
     <button class="close-btn" type="button" id="close-btn">Закрыть</button>
   </div>
   <ul>
+    <li><a href="#video">Наше промо</a></li>
     <li><a href="#about">О группе</a></li>
     <li><a href="#setlist">Сет-лист</a></li>
     <li><a href="#band">Состав</a></li>
@@ -289,6 +295,12 @@ footer small b{font-family:var(--head);font-weight:900;color:var(--text);letter-
     </div>
   </div>
 </div>
+
+<section class="video" id="video" aria-label="Наше промо">
+  <div class="wrap">
+    <div class="frame"><iframe src="https://kinescope.io/embed/s5UgdvHxu5hzxXniXj5Nty" title="CoverON — видео" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock;" allowfullscreen loading="lazy"></iframe></div>
+  </div>
+</section>
 
 <section class="facts" aria-label="Коротко о группе">
   <div class="wrap">
@@ -394,6 +406,7 @@ footer small b{font-family:var(--head);font-weight:900;color:var(--text);letter-
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CoverON, на главную"><img src="img/logo.svg" alt="CoverON" width="1869" height="694" loading="lazy"></a>
     <ul class="fnav">
+      <li><a href="#video">Наше промо</a></li>
       <li><a href="#about">О группе</a></li>
       <li><a href="#setlist">Сет-лист</a></li>
         <li><a href="#band">Состав</a></li>
